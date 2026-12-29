@@ -88,6 +88,3 @@ customer-shopping-trends-analysis/
 
 **Sumit Sharma** — [GitHub](https://github.com/sharmasumit16)
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
